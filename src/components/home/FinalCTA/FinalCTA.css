@@ -1,0 +1,65 @@
+.final-cta-section {
+  background-color: var(--color-bg-container-high);
+  border-top: 1px solid var(--color-outline-variant);
+  padding-top: var(--spacing-3xl);
+  padding-bottom: var(--spacing-3xl);
+}
+
+.final-cta-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  max-width: 680px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.final-cta-title {
+  color: var(--color-text-primary);
+  margin-bottom: var(--spacing-md);
+}
+
+.final-cta-desc {
+  color: var(--color-tertiary);
+  margin-bottom: var(--spacing-2xl);
+}
+
+.final-cta-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+  width: 100%;
+  max-width: 440px;
+}
+
+.final-cta-input {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--color-tertiary);
+  padding: 16px 0;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--color-text-primary);
+  transition: border-color var(--transition-fast);
+  text-align: center;
+}
+
+.final-cta-input:focus {
+  border-color: var(--color-secondary);
+}
+
+.final-cta-input::placeholder {
+  color: rgba(200, 198, 197, 0.5);
+}
+
+.final-cta-btn {
+  width: 100%;
+  margin-top: var(--spacing-md);
+}
+
+.final-cta-success {
+  padding: var(--spacing-xl);
+  max-width: 440px;
+  width: 100%;
+}
