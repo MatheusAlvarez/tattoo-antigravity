@@ -1,0 +1,62 @@
+:root {
+  /* Colors - Void-Black & Crimson Elegance (Stitch Obsidian & Ink) */
+  --color-bg-primary: #131313;
+  --color-bg-surface: #0e0e0e;
+  --color-bg-container-low: #1c1b1b;
+  --color-bg-container: #201f1f;
+  --color-bg-container-high: #2a2a2a;
+  --color-bg-container-highest: #353534;
+  
+  /* Accents */
+  --color-primary: #ffb4a8;
+  --color-primary-dark: #8b0000;
+  --color-on-primary: #690000;
+  --color-secondary: #e9c176;
+  --color-on-secondary: #412d00;
+  --color-tertiary: #c8c6c5;
+  
+  /* Text & Lines */
+  --color-text-primary: #e5e2e1;
+  --color-text-muted: #aa8984;
+  --color-outline: #aa8984;
+  --color-outline-variant: #5a403c;
+  --color-border-subtle: rgba(170, 137, 132, 0.15);
+  
+  /* Fonts */
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono-label: 'Space Grotesk', monospace, sans-serif;
+  
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 40px;
+  --spacing-2xl: 64px;
+  --spacing-3xl: 120px;
+  
+  --container-max: 1440px;
+  --gutter-desktop: 40px;
+  --gutter-mobile: 20px;
+  
+  /* Border Radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+  
+  /* Shadows & Glass */
+  --glass-bg: rgba(255, 255, 255, 0.03);
+  --glass-bg-hover: rgba(255, 255, 255, 0.07);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --glass-blur: blur(20px);
+  --shadow-atmospheric: 0 20px 60px rgba(139, 0, 0, 0.15);
+  --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.5);
+  
+  /* Transitions */
+  --transition-fast: 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-normal: 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-slow: 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
