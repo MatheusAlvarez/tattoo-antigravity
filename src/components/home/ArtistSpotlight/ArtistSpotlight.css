@@ -1,0 +1,22 @@
+.artist-spotlight-section {
+  background-color: var(--color-bg-surface);
+  border-top: 1px solid var(--color-border-subtle);
+  border-bottom: 1px solid var(--color-border-subtle);
+}
+
+.artist-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-xl);
+}
+
+.artist-card {
+  height: 100%;
+}
+
+@media (max-width: 992px) {
+  .artist-grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-lg);
+  }
+}
