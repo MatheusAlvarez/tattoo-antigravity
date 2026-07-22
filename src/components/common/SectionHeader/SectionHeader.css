@@ -1,0 +1,33 @@
+.section-header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-2xl);
+  max-width: 760px;
+}
+
+.section-header--center {
+  align-items: center;
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.section-header--left {
+  align-items: flex-start;
+  text-align: left;
+}
+
+.section-header__subtitle {
+  color: var(--color-secondary);
+}
+
+.section-header__title {
+  color: var(--color-text-primary);
+  margin-top: 4px;
+}
+
+.section-header__description {
+  color: var(--color-tertiary);
+  margin-top: 4px;
+}
