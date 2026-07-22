@@ -4,53 +4,31 @@ import './Footer.css';
 
 export function Footer() {
   return (
-    <footer className="footer">
-      <div className="container footer-container">
-        <div className="footer-grid">
-          {/* Brand Info */}
-          <div className="footer-brand-col">
-            <Link to="/" className="footer-brand">
-              <span className="footer-brand__soul">INK & SOUL</span>
-              <span className="footer-brand__sub">STUDIO</span>
-            </Link>
-            <p className="footer-tagline body-md">
-              Arte permanente de vanguarda. Fusão entre precisão estética, rituais autorais e alta expressão artística.
+    <footer className="stitch-footer">
+      <div className="container stitch-footer-container">
+        <div className="stitch-footer-grid">
+          <div className="stitch-footer-brand-col">
+            <h3 className="stitch-footer-brand">EPHEMERAL ART</h3>
+            <p className="body-lg stitch-footer-tagline">Arte na pele, projetada para a eternidade.</p>
+            <p className="label-caps stitch-footer-copyright">
+              © {new Date().getFullYear()} EPHEMERAL ART TATTOO. ALL RIGHTS RESERVED.
             </p>
-            <span className="label-caps footer-location">São Paulo • Brasil</span>
           </div>
 
-          {/* Quick Links */}
-          <div className="footer-links-col">
-            <h4 className="footer-title label-caps">Navegação</h4>
-            <ul className="footer-links">
-              <li><Link to="/">Início</Link></li>
-              <li><Link to="/processo-criativo">Processo Criativo</Link></li>
-              <li><Link to="/portfolio">Portfólio Autorias</Link></li>
-              <li><Link to="/sobre">Sobre o Estúdio</Link></li>
-              <li><Link to="/blog">Blog & Conceitos</Link></li>
-              <li><Link to="/contato">Contato</Link></li>
+          <div className="stitch-footer-col">
+            <h4 className="label-caps stitch-footer-heading">Social</h4>
+            <ul className="stitch-footer-list">
+              <li><a href="https://instagram.com" target="_blank" rel="noreferrer">Instagram</a></li>
+              <li><a href="https://tiktok.com" target="_blank" rel="noreferrer">TikTok</a></li>
             </ul>
           </div>
 
-          {/* Studio Hours & Booking */}
-          <div className="footer-info-col">
-            <h4 className="footer-title label-caps">Atendimento</h4>
-            <p className="body-md">Terça a Sábado: 11h às 20h</p>
-            <p className="body-md">Atendimento sob agendamento prévio</p>
-            <div className="footer-cta-box">
-              <Link to="/agendamento" className="footer-cta-link label-caps">
-                Solicitar Orçamento Autorizado →
-              </Link>
-            </div>
-          </div>
-        </div>
-
-        <div className="footer-bottom">
-          <p className="footer-copyright body-md">
-            © {new Date().getFullYear()} Ink & Soul Studio. Todos os direitos reservados.
-          </p>
-          <div className="footer-legal">
-            <span className="body-md">Privacidade & Termos</span>
+          <div className="stitch-footer-col">
+            <h4 className="label-caps stitch-footer-heading">Legal</h4>
+            <ul className="stitch-footer-list">
+              <li><Link to="#">Privacy Policy</Link></li>
+              <li><Link to="#">Terms of Service</Link></li>
+            </ul>
           </div>
         </div>
       </div>

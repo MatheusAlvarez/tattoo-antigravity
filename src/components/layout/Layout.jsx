@@ -9,9 +9,9 @@ import { Footer } from './Footer/Footer';
  */
 export function Layout({ children }) {
   return (
-    <div className="app-layout">
+    <div className="app-layout" style={{ display: 'flex', flexDirection: 'column', minHeight: '100vh' }}>
       <Navbar />
-      <main className="app-main" style={{ paddingTop: '100px', minHeight: 'calc(100vh - 400px)' }}>
+      <main className="app-main" style={{ flexGrow: 1 }}>
         {children}
       </main>
       <Footer />

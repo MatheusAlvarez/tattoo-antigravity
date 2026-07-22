@@ -8,46 +8,44 @@ export function Navbar() {
   const location = useLocation();
 
   const navLinks = [
-    { path: '/', label: 'Início' },
-    { path: '/processo-criativo', label: 'Processo Criativo' },
-    { path: '/portfolio', label: 'Portfólio' },
-    { path: '/sobre', label: 'Sobre o Estúdio' },
+    { path: '/', label: 'Home' },
+    { path: '/portfolio', label: 'Portfolio' },
+    { path: '/sobre', label: 'Studio' },
+    { path: '/processo-criativo', label: 'Process' },
     { path: '/blog', label: 'Blog' },
-    { path: '/contato', label: 'Contato' },
   ];
 
   const toggleMenu = () => setIsOpen(!isOpen);
   const closeMenu = () => setIsOpen(false);
 
   return (
-    <header className="navbar-header glass-panel">
-      <div className="container navbar-container">
-        <Link to="/" className="navbar-brand" onClick={closeMenu}>
-          <span className="navbar-brand__soul">INK & SOUL</span>
-          <span className="navbar-brand__sub">STUDIO</span>
+    <nav className="glass-nav">
+      <div className="container nav-container">
+        <Link to="/" className="nav-brand" onClick={closeMenu}>
+          EPHEMERAL ART
         </Link>
 
-        {/* Mobile Toggle Button */}
+        {/* Mobile Toggle */}
         <button
-          className={`navbar-toggle ${isOpen ? 'navbar-toggle--open' : ''}`}
+          className={`nav-toggle ${isOpen ? 'nav-toggle--open' : ''}`}
           onClick={toggleMenu}
-          aria-label="Alternar menu de navegação"
+          aria-label="Menu"
         >
-          <span className="navbar-toggle__bar" />
-          <span className="navbar-toggle__bar" />
-          <span className="navbar-toggle__bar" />
+          <span className="nav-toggle__line" />
+          <span className="nav-toggle__line" />
+          <span className="nav-toggle__line" />
         </button>
 
-        {/* Navigation Menu */}
-        <nav className={`navbar-nav ${isOpen ? 'navbar-nav--active' : ''}`}>
-          <ul className="navbar-list">
+        {/* Navigation */}
+        <div className={`nav-menu ${isOpen ? 'nav-menu--active' : ''}`}>
+          <ul className="nav-links">
             {navLinks.map((link) => {
               const isActive = location.pathname === link.path;
               return (
-                <li key={link.path} className="navbar-item">
+                <li key={link.path}>
                   <Link
                     to={link.path}
-                    className={`navbar-link ${isActive ? 'navbar-link--active' : ''}`}
+                    className={`nav-link ${isActive ? 'nav-link--active' : ''}`}
                     onClick={closeMenu}
                   >
                     {link.label}
@@ -57,15 +55,15 @@ export function Navbar() {
             })}
           </ul>
 
-          <div className="navbar-cta">
+          <div className="nav-action">
             <Link to="/agendamento" onClick={closeMenu}>
               <Button variant="primary" size="sm">
-                Agendar Sessão
+                Agendar
               </Button>
             </Link>
           </div>
-        </nav>
+        </div>
       </div>
-    </header>
+    </nav>
   );
 }
