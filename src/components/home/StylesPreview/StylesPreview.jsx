@@ -1,4 +1,5 @@
 import React from 'react';
+import blackworkImg from '../../../assets/01.jpg';
 import './StylesPreview.css';
 
 export function StylesPreview() {
@@ -17,7 +18,7 @@ export function StylesPreview() {
           </div>
           <div className="style-media style-media--square">
             <img
-              src="https://images.unsplash.com/photo-1562962230-16e4623d36e6?q=80&w=800&auto=format&fit=crop"
+              src={blackworkImg}
               alt="Blackwork Tattoo Style"
               loading="lazy"
             />
