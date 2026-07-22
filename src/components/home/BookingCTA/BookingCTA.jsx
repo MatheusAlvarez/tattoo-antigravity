@@ -11,7 +11,7 @@ export function BookingCTA() {
         <div className="booking-cta-banner glass-panel">
           <div className="booking-cta-content">
             <Badge text="AGENDAMENTO RESTRITO & PRIVADO" variant="crimson" />
-            
+
             <h2 className="booking-cta-title headline-lg">
               Pronto para imortalizar sua visão em pele?
             </h2>
